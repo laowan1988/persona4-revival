@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://persona4-revival.395632882.workers.dev/sitemap.xml
