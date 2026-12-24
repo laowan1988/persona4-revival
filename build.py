@@ -171,7 +171,7 @@ home_body = """
   <div class="shade"></div>
   <div class="htxt">
     <div class="wrap">
-      <div class="kicker">Investigation File · Release 18 Feb 2027 · Updated 18 December 2026</div>
+      <div class="kicker">Investigation File · Release 18 Feb 2027 · Updated 24 December 2026</div>
       <h1>Persona 4 Revival — Release Date, Story, Gameplay &amp; Platforms</h1>
       <p class="lede">ATLUS remakes Persona 4 Golden for a modern generation: back to Inaba, the Midnight Channel, and the Investigation Team — on PS5, Xbox, PC and Game Pass from 18 February 2027 (Switch 2 on 20 May). Everything confirmed so far in one file.</p>
     </div>
@@ -193,7 +193,7 @@ home_body = """
     <h2><span class="idx">01</span>What is Persona 4 Revival?</h2>
     <p><b>Persona 4 Revival</b> is a full remake of <b>Persona 4 Golden</b> from <b>ATLUS</b> (P-Studio), published by SEGA. It keeps the original story and reworks visuals, UI, battles, events and cutscenes for the modern era — with new content and quality-of-life features. The game launches <b>18 February 2027</b> on PS5, Xbox Series X|S, Windows, Steam, and Xbox Game Pass day one; the <b>Nintendo Switch 2</b> version arrives <b>20 May 2027</b>.</p>
     <p>The setup: you are a high-school student who moves to <b>Inaba</b>, a quiet town in rural Japan, for a year. Rumours speak of the <b>Midnight Channel</b> — a mysterious broadcast that only appears on rainy nights. When people start disappearing and a corpse is found, you and your new friends form an <b>Investigation Team</b> to uncover the truth, awakening the power called <b>Persona</b> to face the Shadows.</p>
-    <div class="note"><b>Pre-release page.</b> Facts here come from ATLUS/SEGA announcements, the official site and the Steam store as of 18 December 2026. Anything not officially confirmed is left out — check the official site for final details.</div>
+    <div class="note"><b>Pre-release page.</b> Facts here come from ATLUS/SEGA announcements, the official site and the Steam store as of 24 December 2026. Anything not officially confirmed is left out — check the official site for final details. <b>24 Dec update:</b> ATLUS says Persona 4 Revival has passed <b>2 million wishlists</b> — the most wishlisted Persona game of all time.</div>
   </section>
 
   <section class="blk">
@@ -221,6 +221,7 @@ home_body = """
   <section class="blk">
     <h2><span class="idx">04</span>Quick answers</h2>
     <details class="faq"><summary>When does Persona 4 Revival release?</summary><p>18 February 2027 on PS5, Xbox Series X|S, Windows and Steam (and Xbox Game Pass day one). The Nintendo Switch 2 version follows on 20 May 2027.</p></details>
+    <details class="faq"><summary>How many wishlists does Persona 4 Revival have?</summary><p>Over <b>2 million</b> as of 24 December 2026 — ATLUS says that makes it the most wishlisted Persona game of all time. Persona 4 Golden was the first Persona game released on Steam.</p></details>
     <details class="faq"><summary>Is it on Xbox Game Pass?</summary><p>Yes — SEGA announced Game Pass for launch day on Xbox and PC.</p></details>
     <details class="faq"><summary>Is it a remake or a remaster?</summary><p>A full remake of Persona 4 Golden: enhanced graphics, UI, combat and cutscenes, plus added content and quality-of-life features. The story line stays the same.</p></details>
     <details class="faq"><summary>Does it have Chinese?</summary><p>Yes — subtitles in Simplified and Traditional Chinese. Chinese voice audio is scheduled to be added via a post-launch update (per SEGA Asia).</p></details>
@@ -246,7 +247,7 @@ rel_body = """
 """ + crumbs("Release date") + """
   <div class="pagehead">
     <h1>Persona 4 Revival Release Date, Price &amp; Editions</h1>
-    <p class="lede">Persona 4 Revival releases 18 February 2027, with the Switch 2 version on 20 May 2027. Here are the dates, the editions, the prices announced and the pre-order bonus — checked 18 December 2026.</p>
+    <p class="lede">Persona 4 Revival releases 18 February 2027, with the Switch 2 version on 20 May 2027. Here are the dates, the editions, the prices announced and the pre-order bonus — checked 24 December 2026. ATLUS says the game has passed 2 million wishlists (24 December 2026), the most of any Persona game.</p>
   </div>
 
   <section class="blk">
@@ -444,7 +445,7 @@ plat_body = """
 """ + crumbs("Platforms") + """
   <div class="pagehead">
     <h1>Persona 4 Revival Platforms, Game Pass &amp; Languages</h1>
-    <p class="lede">Where Persona 4 Revival launches, what Xbox Game Pass includes, the Switch 2 delay, and the language details (including the Chinese-voice plan). Checked 18 December 2026.</p>
+    <p class="lede">Where Persona 4 Revival launches, what Xbox Game Pass includes, the Switch 2 delay, and the language details (including the Chinese-voice plan). Checked 24 December 2026.</p>
   </div>
 
   <section class="blk">
@@ -518,7 +519,7 @@ platforms_html = page(
 # LEGAL
 # ===========================================================================
 EMAIL = "a395632882@gmail.com"
-UPD = "18 December 2026"
+UPD = "24 December 2026"
 
 about_body = """<div class="wrap legal">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">P4 Revival Investigation File</a> / About</nav>
@@ -745,6 +746,7 @@ SITE_GEO = {
         "Release date: 18 February 2027 on PS5, Xbox, PC and Xbox Game Pass (day one); Nintendo Switch 2 on 20 May 2027.",
         "Setting: Inaba, the Midnight Channel and the Investigation Team.",
         "Steam (China) standard edition: 298 yuan.",
+        "ATLUS announced on 24 December 2026 that Persona 4 Revival passed 2 million wishlists, making it the most wishlisted Persona game of all time; Persona 4 Golden was the first Persona game released on Steam.",
     ],
     "note": "Independent fan guide, not affiliated with ATLUS or SEGA. Details are confirmed as of the date shown on the page; check the official store page before buying.",
 }
